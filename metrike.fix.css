@@ -66,3 +66,12 @@
 :is(.i-300600, .i-300250, .i-970150, .i-970250, .i-72890):has(.adb-placeholder-blank) {
   display: none;
 }
+
+/* ajuste para 12/2026 */
+.mk-ad-slot {
+  max-width: 100vw !important;
+}
+
+.mk-ad-slot iframe {
+  width: 100vw !important;
+}
