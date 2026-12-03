@@ -74,6 +74,6 @@
   }
 
   .mk-ad-slot iframe {
-    width: 100vw !important;
+    max-width: 100% !important;
   }
 }
